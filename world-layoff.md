@@ -1,4 +1,4 @@
-🧾 Data Collection:
+ Data Collection:
 The original dataset was sourced from [Layoffs.fyi](https://layoffs.fyi/), a public tracker of tech layoffs, and imported into MySQL as a raw table named layoffs.
 
 🛠️ Data Cleaning Process (SQL):
@@ -28,7 +28,7 @@ Flagged and reviewed null or empty industries.
 
 Dropped Unnecessary Columns
 
-Removed row_num after final cleaning step.
+Removed row_num after the final cleaning step.
 
 💻 Tools Used:
 MySQL Workbench
